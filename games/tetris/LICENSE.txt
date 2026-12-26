@@ -1,0 +1,3 @@
+React Tetris by chvin - https://github.com/chvin/react-tetris
+License: Apache-2.0 (as declared in the project package.json).
+This folder is the built game from the docs/ folder of that repository.
