@@ -1,0 +1,223 @@
+[
+    {
+        "id": "tetris",
+        "title": "React Tetris",
+        "genre": "Puzzle",
+        "level": "Easy",
+        "icon": "🧱",
+        "url": "games/tetris/index.html",
+        "desc": "Classic falling blocks with a clean look.",
+        "credit": "chvin (Apache-2.0)",
+        "saves": true
+    },
+    {
+        "id": "clumsybird",
+        "title": "Clumsy Bird",
+        "genre": "Arcade",
+        "level": "Easy",
+        "icon": "🐦",
+        "url": "games/clumsy-bird/index.html",
+        "desc": "Tap to flap through the pipes.",
+        "credit": "Ellison Leão (GPL-3.0)",
+        "saves": false
+    },
+    {
+        "id": "snake",
+        "title": "Snake",
+        "genre": "Arcade",
+        "level": "Easy",
+        "icon": "🐍",
+        "url": "games/snake/index.html",
+        "desc": "Eat the food, grow longer and never bite your own tail.",
+        "credit": "Patrick Gillespie (MIT)",
+        "saves": false
+    },
+    {
+        "id": "breakout",
+        "title": "Breakout",
+        "genre": "Arcade",
+        "level": "Easy",
+        "icon": "🧲",
+        "url": "games/breakout/index.html",
+        "desc": "Bounce the ball, smash every brick and clear level after level.",
+        "credit": "Jake Gordon (MIT)",
+        "saves": true
+    },
+    {
+        "id": "bubble-shooter",
+        "title": "Bubble Shooter",
+        "genre": "Arcade",
+        "level": "Easy",
+        "icon": "🫧",
+        "url": "games/bubble-shooter/index.html",
+        "desc": "Aim, shoot and pop groups of three or more bubbles.",
+        "credit": "Talha Bin Yousaf (MIT)",
+        "saves": false
+    },
+    {
+        "id": "connect-four",
+        "title": "Connect Four",
+        "genre": "Board",
+        "level": "Easy",
+        "icon": "🟡",
+        "url": "games/connect-four/index.html",
+        "desc": "Two players take turns. Line up four to win.",
+        "credit": "Talha Bin Yousaf (MIT)",
+        "saves": true
+    },
+    {
+        "id": "particle-clicker",
+        "title": "Particle Clicker",
+        "genre": "Idle",
+        "level": "Easy",
+        "icon": "⚛️",
+        "url": "games/particle-clicker/index.html",
+        "desc": "Click to collect data, hire scientists and run a physics lab.",
+        "credit": "Igor Babuschkin and team (MIT)",
+        "saves": true
+    },
+    {
+        "id": "minesweeper",
+        "title": "Minesweeper",
+        "genre": "Puzzle",
+        "level": "Medium",
+        "icon": "💣",
+        "url": "games/minesweeper/index.html",
+        "desc": "Use the numbers to find every safe square without hitting a mine.",
+        "credit": "Talha Bin Yousaf (MIT)",
+        "saves": true
+    },
+    {
+        "id": "platformer",
+        "title": "Tiny Platformer",
+        "genre": "Platformer",
+        "level": "Medium",
+        "icon": "🪜",
+        "url": "games/platformer/index.html",
+        "desc": "Run, jump and collect the gold while dodging monsters.",
+        "credit": "Jake Gordon (MIT)",
+        "saves": false
+    },
+    {
+        "id": "astray",
+        "title": "Astray",
+        "genre": "Puzzle",
+        "level": "Medium",
+        "icon": "🌀",
+        "url": "games/astray/index.html",
+        "desc": "Roll a ball through 3D mazes that grow with every level.",
+        "credit": "wwwtyro (public domain)",
+        "saves": true
+    },
+    {
+        "id": "sudoku",
+        "title": "Sudoku",
+        "genre": "Puzzle",
+        "level": "Medium",
+        "icon": "🔢",
+        "url": "games/sudoku/index.html",
+        "desc": "Fill the grid so every row, column and box has 1 to 9.",
+        "credit": "Talha Bin Yousaf (MIT)",
+        "saves": true
+    },
+    {
+        "id": "reversi",
+        "title": "Reversi",
+        "genre": "Board",
+        "level": "Medium",
+        "icon": "⚫",
+        "url": "games/reversi/index.html",
+        "desc": "Flip the computer's discs and own the board.",
+        "credit": "Talha Bin Yousaf (MIT)",
+        "saves": true
+    },
+    {
+        "id": "checkers",
+        "title": "Checkers",
+        "genre": "Board",
+        "level": "Medium",
+        "icon": "🔴",
+        "url": "games/checkers/index.html",
+        "desc": "Jump over the computer's pieces and crown your kings.",
+        "credit": "Talha Bin Yousaf (MIT)",
+        "saves": true
+    },
+    {
+        "id": "solitaire",
+        "title": "Solitaire",
+        "genre": "Card",
+        "level": "Medium",
+        "icon": "🃏",
+        "url": "games/solitaire/index.html",
+        "desc": "Classic Klondike: sort the whole deck onto the four piles.",
+        "credit": "Talha Bin Yousaf (MIT)",
+        "saves": true
+    },
+    {
+        "id": "battleship",
+        "title": "Battleship",
+        "genre": "Strategy",
+        "level": "Medium",
+        "icon": "🚢",
+        "url": "games/battleship/index.html",
+        "desc": "Place your fleet and sink the computer's ships first.",
+        "credit": "Talha Bin Yousaf (MIT)",
+        "saves": false
+    },
+    {
+        "id": "radiusraid",
+        "title": "Radius Raid",
+        "genre": "Shooter",
+        "level": "Hard",
+        "icon": "🚀",
+        "url": "games/radius-raid/index.html",
+        "desc": "Neon space shooter: survive wave after wave of enemies.",
+        "credit": "Jack Rugile (MIT)",
+        "saves": false,
+        "featured": true
+    },
+    {
+        "id": "chess",
+        "title": "Chess AI",
+        "genre": "Board",
+        "level": "Hard",
+        "icon": "♟️",
+        "url": "games/chess/index.html",
+        "desc": "Beat a chess computer, then make it think harder.",
+        "credit": "Zhang Zeyu (MIT)",
+        "saves": true
+    },
+    {
+        "id": "nonogram",
+        "title": "Nonogram",
+        "genre": "Puzzle",
+        "level": "Hard",
+        "icon": "🧩",
+        "url": "games/nonogram/index.html",
+        "desc": "Use the number clues to paint the hidden picture.",
+        "credit": "Talha Bin Yousaf (MIT)",
+        "saves": true
+    },
+    {
+        "id": "mahjong",
+        "title": "Mahjong Solitaire",
+        "genre": "Puzzle",
+        "level": "Hard",
+        "icon": "🀄",
+        "url": "games/mahjong/index.html",
+        "desc": "Match free pairs of tiles until the board is empty.",
+        "credit": "Talha Bin Yousaf (MIT)",
+        "saves": true
+    },
+    {
+        "id": "code-breaker",
+        "title": "Code Breaker",
+        "genre": "Puzzle",
+        "level": "Hard",
+        "icon": "🔐",
+        "url": "games/code-breaker/index.html",
+        "desc": "Guess the secret color code from the hints you get.",
+        "credit": "Talha Bin Yousaf (MIT)",
+        "saves": true
+    }
+]
