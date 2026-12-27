@@ -76,6 +76,17 @@ npm install
 npm run dev
 ```
 
+## Si të përdoret
+
+1. Hapni **Games**, zgjidhni një lojë dhe shtypni **Play**.
+2. Me **⛶ Fullscreen** loja zmadhohet, me **✕ Exit fullscreen** ktheheni.
+3. Me **♥** shtoni lojën te **Favorites**.
+4. Te lojërat me 💾 shtypni **Save session** dhe vazhdoni më vonë nga **Saved**.
+5. Për të dërguar rezultate, krijoni llogari te **Sign up** ose kyçuni te **Log in**.
+6. Pas lojës shkruani rezultatin te **Post your score** dhe shikojeni te **Leaderboard**.
+7. Te **Contact** (pasi të kyçeni) mund të propozoni një lojë ose të raportoni një problem.
+8. Kontrollat e çdo loje gjenden te faqja **Help**.
+
 ## Ekipi
 
 | Anëtari | Detyrat |
