@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Log in | Violet Vault</title>
+    <link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@500;700&family=DM+Sans:wght@400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+
+<body id="login">
+
+    <header>
+        <div class="left">
+            <button type="button" id="menu-button" class="burger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <a class="brand" href="index.html">
+                <img src="images/logo.svg" alt="Violet Vault logo">
+                Violet Vault
+            </a>
+        </div>
+
+        <div class="auth">
+            <span id="guest-links">
+                <a class="btn ghost" href="login.html">Log in</a>
+                <a class="btn" href="signup.html">Sign up</a>
+            </span>
+            <a id="user-link" class="user" href="profile.html" style="display: none;">
+                <span id="user-avatar" class="avatar"></span>
+                <span id="user-name"></span>
+            </a>
+        </div>
+
+        <div id="overlay" class="overlay"></div>
+
+        <nav id="nav" class="drawer">
+            <button type="button" id="menu-close" class="close">✕</button>
+            <a href="index.html">Home</a>
+            <a href="games.html">Games</a>
+            <a href="finder.html">Game Finder</a>
+            <a href="favorites.html">Favorites</a>
+            <a href="saved.html">Saved</a>
+            <a href="play.html">Play</a>
+            <a href="scores.html">Leaderboard</a>
+            <a href="achievements.html">Achievements</a>
+            <a href="help.html">Help</a>
+            <a href="contact.html">Contact</a>
+            <a href="profile.html">Profile</a>
+        </nav>
+    </header>
+
+    <main>
+        <p id="loading" class="message">Loading games...</p>
+        <h1>Log in</h1>
+
+        <section class="panel" id="logged-in">
+            <p>You are logged in as <strong id="logged-in-name"></strong>.</p>
+            <div class="row">
+                <a class="btn" href="profile.html">Go to your profile</a>
+                <a class="btn ghost" href="games.html">Play a game</a>
+                <button type="button" class="btn ghost" id="logout-button">Log out</button>
+            </div>
+        </section>
+
+        <div id="login-forms">
+            <form class="panel narrow" id="login-form">
+                <h2>Welcome back</h2>
+                <p class="muted">Enter the email and password of your account.</p>
+                <label for="login-email">Email</label>
+                <input type="email" id="login-email" name="email" required>
+
+                <label for="login-password">Password</label>
+                <input type="password" id="login-password" name="password" required>
+                <p id="login-message" class="message error"></p>
+                <button type="submit" class="btn">Log in</button>
+                <p>No account yet? <a href="signup.html">Sign up</a></p>
+            </form>
+        </div>
+
+        <p class="muted"><small>Your account is saved only in this browser. Your password is never saved: only a SHA-256 code made from it is kept, and it is checked when you log in.</small></p>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Violet Vault. Games belong to their authors and are embedded for free play.</p>
+    </footer>
+
+    <div id="notice">
+        <p id="notice-text"></p>
+        <button type="button" id="notice-close" class="chip">Close</button>
+    </div>
+
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="js/app.js"></script>
+    <script src="js/account.js"></script>
+    <script src="js/scoring.js"></script>
+
+</body>
+
+</html>
