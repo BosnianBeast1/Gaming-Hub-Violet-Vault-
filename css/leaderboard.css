@@ -1,0 +1,23 @@
+/* Violet Vault - leaderboard and scoring styles.
+   Loaded after styles.css on scores.html and play.html. */
+
+/* The row of the logged-in player */
+.me {
+    background-color: rgba(255, 111, 165, 0.18);
+}
+
+.big-number {
+    color: #ff6fa5;
+    font-family: "Chakra Petch", Arial, sans-serif;
+    font-size: 30px;
+    font-weight: 700;
+}
+
+.how {
+    margin: 8px 0 16px;
+    padding-left: 20px;
+}
+
+#score-panel {
+    margin-top: 24px;
+}
