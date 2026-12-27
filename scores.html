@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Leaderboard | Violet Vault</title>
+    <link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@500;700&family=DM+Sans:wght@400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="stylesheet" href="css/leaderboard.css">
+</head>
+
+<body id="scores">
+
+    <header>
+        <div class="left">
+            <button type="button" id="menu-button" class="burger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <a class="brand" href="index.html">
+                <img src="images/logo.svg" alt="Violet Vault logo">
+                Violet Vault
+            </a>
+        </div>
+
+        <div class="auth">
+            <span id="guest-links">
+                <a class="btn ghost" href="login.html">Log in</a>
+                <a class="btn" href="signup.html">Sign up</a>
+            </span>
+            <a id="user-link" class="user" href="profile.html" style="display: none;">
+                <span id="user-avatar" class="avatar"></span>
+                <span id="user-name"></span>
+            </a>
+        </div>
+
+        <div id="overlay" class="overlay"></div>
+
+        <nav id="nav" class="drawer">
+            <button type="button" id="menu-close" class="close">✕</button>
+            <a href="index.html">Home</a>
+            <a href="games.html">Games</a>
+            <a href="finder.html">Game Finder</a>
+            <a href="favorites.html">Favorites</a>
+            <a href="saved.html">Saved</a>
+            <a href="play.html">Play</a>
+            <a href="scores.html" class="current">Leaderboard</a>
+            <a href="achievements.html">Achievements</a>
+            <a href="help.html">Help</a>
+            <a href="contact.html">Contact</a>
+            <a href="profile.html">Profile</a>
+        </nav>
+    </header>
+
+    <main>
+        <p id="loading" class="message">Loading games...</p>
+        <h1>Leaderboard</h1>
+        <p>Earn Vault Points as you play and post your best result in each game.</p>
+
+        <section class="panel">
+            <h2>Your standing</h2>
+
+            <div id="standing-guest">
+                <p>Log in to earn Vault Points and post scores. Guests can look at the boards but are not on them.</p>
+                <a class="btn" href="login.html">Log in</a>
+            </div>
+
+            <div id="standing-user">
+                <p><span class="big-number" id="my-points">0 VP</span> <span id="my-rank"></span></p>
+                <div class="bar">
+                    <div class="bar-fill" id="rank-bar"></div>
+                </div>
+                <small class="muted" id="rank-next"></small>
+            </div>
+        </section>
+
+        <div class="chips" id="tabs">
+            <button type="button" class="chip" id="tab-overall">Overall</button>
+            <button type="button" class="chip" id="tab-game">By game</button>
+        </div>
+
+        <div class="tools" id="game-bar">
+            <label for="board-game">Game</label>
+            <select id="board-game"></select>
+        </div>
+
+        <p class="muted" id="board-title"></p>
+
+        <div class="scroll">
+            <table>
+                <thead id="board-head"></thead>
+                <tbody id="board-rows"></tbody>
+            </table>
+        </div>
+
+        <p id="board-summary"></p>
+
+        <section class="panel">
+            <h2>How points work</h2>
+            <ul class="how">
+                <li>+50 VP for each achievement you unlock</li>
+                <li>+25 VP for each different game you try</li>
+                <li>+30 VP for each game where you post a score</li>
+            </ul>
+            <p class="muted">Ranks: Rookie (0), Player (100), Challenger (300), Veteran (600), Elite (1000), Legend (1600).</p>
+            <p class="muted">Scores are typed in by players and saved in this browser. Demo players are placeholders.</p>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Violet Vault. Games belong to their authors and are embedded for free play.</p>
+    </footer>
+
+    <div id="notice">
+        <p id="notice-text"></p>
+        <button type="button" id="notice-close" class="chip">Close</button>
+    </div>
+
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="js/app.js"></script>
+    <script src="js/account.js"></script>
+    <script src="js/scoring.js"></script>
+
+</body>
+
+</html>
